@@ -1,0 +1,145 @@
+export const elements = [
+    // ===== PERÍODO 1 =====
+    { symbol: "H",  name: "Hidrogênio",  atomicNumber: 1,  mass: 1.008,  period: 1, group: 1,  type: "Não-metal", state: "Gás", gridRow: 1, gridColumn: 1,  discovery: "1766", details: "Elemento mais abundante do universo." },
+    { symbol: "He", name: "Hélio",       atomicNumber: 2,  mass: 4.0026, period: 1, group: 18, type: "Gás Nobre", state: "Gás", gridRow: 1, gridColumn: 18, discovery: "1895", details: "Usado em balões e criogenia." },
+
+    // ===== PERÍODO 2 =====
+    { symbol: "Li", name: "Lítio",       atomicNumber: 3,  mass: 6.94,   period: 2, group: 1,  type: "Metal Alcalino",         state: "Sólido", gridRow: 2, gridColumn: 1,  discovery: "1817", details: "Baterias recarregáveis." },
+    { symbol: "Be", name: "Berílio",     atomicNumber: 4,  mass: 9.0122, period: 2, group: 2,  type: "Metal Alcalino-terroso", state: "Sólido", gridRow: 2, gridColumn: 2,  discovery: "1798",   details: "Ligas leves." },
+    { symbol: "B",  name: "Boro",        atomicNumber: 5,  mass: 10.81,  period: 2, group: 13, type: "Semimetal",              state: "Sólido", gridRow: 2, gridColumn: 13, discovery: "1808",   details: "Vidros borossilicatados." },
+    { symbol: "C",  name: "Carbono",     atomicNumber: 6,  mass: 12.011, period: 2, group: 14, type: "Não-metal",              state: "Sólido", gridRow: 2, gridColumn: 14, discovery: "Antiguidade", details: "Base da vida orgânica." },
+    { symbol: "N",  name: "Nitrogênio",  atomicNumber: 7,  mass: 14.007, period: 2, group: 15, type: "Não-metal",              state: "Gás",    gridRow: 2, gridColumn: 15, discovery: "1772",   details: "Maior parte do ar." },
+    { symbol: "O",  name: "Oxigênio",    atomicNumber: 8,  mass: 15.999, period: 2, group: 16, type: "Não-metal",              state: "Gás",    gridRow: 2, gridColumn: 16, discovery: "1774",   details: "Essencial à respiração." },
+    { symbol: "F",  name: "Flúor",       atomicNumber: 9,  mass: 18.998, period: 2, group: 17, type: "Halogênio",              state: "Gás",    gridRow: 2, gridColumn: 17, discovery: "1886",   details: "Altamente reativo." },
+    { symbol: "Ne", name: "Neônio",      atomicNumber: 10, mass: 20.18,  period: 2, group: 18, type: "Gás Nobre",              state: "Gás",    gridRow: 2, gridColumn: 18, discovery: "1898",   details: "Luzes de néon." },
+
+    // ===== PERÍODO 3 =====
+    { symbol: "Na", name: "Sódio",       atomicNumber: 11, mass: 22.99,  period: 3, group: 1,  type: "Metal Alcalino", state: "Sólido", gridRow: 3, gridColumn: 1,  discovery: "1807", details: "Sal de cozinha." },
+    { symbol: "Mg", name: "Magnésio",    atomicNumber: 12, mass: 24.305, period: 3, group: 2,  type: "Metal Alcalino-terroso", state: "Sólido", gridRow: 3, gridColumn: 2, discovery: "1755", details: "Importante para a vida." },
+    { symbol: "Al", name: "Alumínio",    atomicNumber: 13, mass: 26.982, period: 3, group: 13, type: "Metal", state: "Sólido", gridRow: 3, gridColumn: 13, discovery: "1825", details: "Leve e resistente." },
+    { symbol: "Si", name: "Silício",     atomicNumber: 14, mass: 28.085, period: 3, group: 14, type: "Semimetal", state: "Sólido", gridRow: 3, gridColumn: 14, discovery: "1824", details: "Semicondutores." },
+    { symbol: "P",  name: "Fósforo",     atomicNumber: 15, mass: 30.974, period: 3, group: 15, type: "Não-metal", state: "Sólido", gridRow: 3, gridColumn: 15, discovery: "1669", details: "Essencial ao DNA." },
+    { symbol: "S",  name: "Enxofre",     atomicNumber: 16, mass: 32.06,  period: 3, group: 16, type: "Não-metal", state: "Sólido", gridRow: 3, gridColumn: 16, discovery: "Antiguidade", details: "Odores e vulcões." },
+    { symbol: "Cl", name: "Cloro",       atomicNumber: 17, mass: 35.45,  period: 3, group: 17, type: "Halogênio", state: "Gás", gridRow: 3, gridColumn: 17, discovery: "1774", details: "Desinfecção." },
+    { symbol: "Ar", name: "Argônio",      atomicNumber: 18, mass: 39.948, period: 3, group: 18, type: "Gás Nobre", state: "Gás", gridRow: 3, gridColumn: 18, discovery: "1894", details: "Presente no ar." },
+
+    // ===== PERÍODO 4 =====
+    { symbol: "K",  name: "Potássio",    atomicNumber: 19, mass: 39.098, period: 4, group: 1,  type: "Metal Alcalino", state: "Sólido", gridRow: 4, gridColumn: 1, discovery: "1807", details: "Essencial ao corpo." },
+    { symbol: "Ca", name: "Cálcio",      atomicNumber: 20, mass: 40.078, period: 4, group: 2,  type: "Metal Alcalino-terroso", state: "Sólido", gridRow: 4, gridColumn: 2, discovery: "Antiguidade", details: "Ossos e conchas." },
+
+    { symbol: "Sc", name: "Escândio",    atomicNumber: 21, mass: 44.956, period: 4, group: 3,  type: "Metal de Transição", state: "Sólido", gridRow: 4, gridColumn: 3, discovery: "1879", details: "Ligas aeroespaciais." },
+    { symbol: "Ti", name: "Titânio",     atomicNumber: 22, mass: 47.867, period: 4, group: 4,  type: "Metal de Transição", state: "Sólido", gridRow: 4, gridColumn: 4, discovery: "1791", details: "Muito resistente." },
+    { symbol: "V",  name: "Vanádio",     atomicNumber: 23, mass: 50.942, period: 4, group: 5,  type: "Metal de Transição", state: "Sólido", gridRow: 4, gridColumn: 5, discovery: "1801", details: "Ligas de aço." },
+    { symbol: "Cr", name: "Cromo",       atomicNumber: 24, mass: 51.996, period: 4, group: 6,  type: "Metal de Transição", state: "Sólido", gridRow: 4, gridColumn: 6, discovery: "1797", details: "Aço inox." },
+    { symbol: "Mn", name: "Manganês",    atomicNumber: 25, mass: 54.938, period: 4, group: 7,  type: "Metal de Transição", state: "Sólido", gridRow: 4, gridColumn: 7, discovery: "1774", details: "Baterias e ligas." },
+    { symbol: "Fe", name: "Ferro",       atomicNumber: 26, mass: 55.845, period: 4, group: 8,  type: "Metal de Transição", state: "Sólido", gridRow: 4, gridColumn: 8, discovery: "Antiguidade", details: "Principal metal industrial." },
+    { symbol: "Co", name: "Cobalto",     atomicNumber: 27, mass: 58.933, period: 4, group: 9,  type: "Metal de Transição", state: "Sólido", gridRow: 4, gridColumn: 9, discovery: "1735", details: "Baterias de lítio." },
+    { symbol: "Ni", name: "Níquel",      atomicNumber: 28, mass: 58.693, period: 4, group: 10, type: "Metal de Transição", state: "Sólido", gridRow: 4, gridColumn: 10, discovery: "1751", details: "Moedas e ligas." },
+    { symbol: "Cu", name: "Cobre",       atomicNumber: 29, mass: 63.546, period: 4, group: 11, type: "Metal de Transição", state: "Sólido", gridRow: 4, gridColumn: 11, discovery: "Antiguidade", details: "Condutores elétricos." },
+    { symbol: "Zn", name: "Zinco",       atomicNumber: 30, mass: 65.38,  period: 4, group: 12, type: "Metal de Transição", state: "Sólido", gridRow: 4, gridColumn: 12, discovery: "1746", details: "Galvanização." },
+
+    { symbol: "Ga", name: "Gálio",       atomicNumber: 31, mass: 69.723, period: 4, group: 13, type: "Metal", state: "Sólido", gridRow: 4, gridColumn: 13, discovery: "1875", details: "Derrete na mão." },
+    { symbol: "Ge", name: "Germânio",    atomicNumber: 32, mass: 72.63,  period: 4, group: 14, type: "Semimetal", state: "Sólido", gridRow: 4, gridColumn: 14, discovery: "1886", details: "Semicondutores." },
+    { symbol: "As", name: "Arsênio",     atomicNumber: 33, mass: 74.922, period: 4, group: 15, type: "Semimetal", state: "Sólido", gridRow: 4, gridColumn: 15, discovery: "1250", details: "Venenoso." },
+    { symbol: "Se", name: "Selênio",     atomicNumber: 34, mass: 78.971, period: 4, group: 16, type: "Não-metal", state: "Sólido", gridRow: 4, gridColumn: 16, discovery: "1817", details: "Painéis solares." },
+    { symbol: "Br", name: "Bromo",       atomicNumber: 35, mass: 79.904, period: 4, group: 17, type: "Halogênio", state: "Líquido", gridRow: 4, gridColumn: 17, discovery: "1826", details: "Fotografia antiga." },
+    { symbol: "Kr", name: "Criptônio",   atomicNumber: 36, mass: 83.798, period: 4, group: 18, type: "Gás Nobre", state: "Gás", gridRow: 4, gridColumn: 18, discovery: "1898", details: "Lâmpadas." },
+
+    // ===== PERÍODO 5 =====
+    { symbol: "Rb", name: "Rubídio",     atomicNumber: 37, mass: 85.468, period: 5, group: 1,  type: "Metal Alcalino", state: "Sólido", gridRow: 5, gridColumn: 1, discovery: "1861", details: "Células fotoelétricas." },
+    { symbol: "Sr", name: "Estrôncio",   atomicNumber: 38, mass: 87.62,  period: 5, group: 2,  type: "Metal Alcalino-terroso", state: "Sólido", gridRow: 5, gridColumn: 2, discovery: "1790", details: "Fogos de artifício vermelhos." },
+
+    { symbol: "Y",  name: "Ítrio",       atomicNumber: 39, mass: 88.906, period: 5, group: 3,  type: "Metal de Transição", state: "Sólido", gridRow: 5, gridColumn: 3, discovery: "1794", details: "Fosforos de telas." },
+    { symbol: "Zr", name: "Zircônio",    atomicNumber: 40, mass: 91.224, period: 5, group: 4,  type: "Metal de Transição", state: "Sólido", gridRow: 5, gridColumn: 4, discovery: "1789", details: "Reatores nucleares." },
+    { symbol: "Nb", name: "Nióbio",      atomicNumber: 41, mass: 92.906, period: 5, group: 5,  type: "Metal de Transição", state: "Sólido", gridRow: 5, gridColumn: 5, discovery: "1801", details: "Aço especial." },
+    { symbol: "Mo", name: "Molibdênio",  atomicNumber: 42, mass: 95.95,  period: 5, group: 6,  type: "Metal de Transição", state: "Sólido", gridRow: 5, gridColumn: 6, discovery: "1778", details: "Ligas super resistentes." },
+    { symbol: "Tc", name: "Tecnécio",    atomicNumber: 43, mass: 98,     period: 5, group: 7,  type: "Metal de Transição", state: "Sólido", gridRow: 5, gridColumn: 7, discovery: "1937", details: "Primeiro elemento artificial." },
+    { symbol: "Ru", name: "Rutênio",     atomicNumber: 44, mass: 101.07, period: 5, group: 8,  type: "Metal de Transição", state: "Sólido", gridRow: 5, gridColumn: 8, discovery: "1844", details: "Ligas elétricas." },
+    { symbol: "Rh", name: "Ródio",       atomicNumber: 45, mass: 102.91, period: 5, group: 9,  type: "Metal de Transição", state: "Sólido", gridRow: 5, gridColumn: 9, discovery: "1803", details: "Catalisadores." },
+    { symbol: "Pd", name: "Paládio",     atomicNumber: 46, mass: 106.42, period: 5, group: 10, type: "Metal de Transição", state: "Sólido", gridRow: 5, gridColumn: 10, discovery: "1803", details: "Eletrônicos." },
+    { symbol: "Ag", name: "Prata",       atomicNumber: 47, mass: 107.87, period: 5, group: 11, type: "Metal de Transição", state: "Sólido", gridRow: 5, gridColumn: 11, discovery: "Antiguidade", details: "Condutor excelente." },
+    { symbol: "Cd", name: "Cádmio",      atomicNumber: 48, mass: 112.41, period: 5, group: 12, type: "Metal de Transição", state: "Sólido", gridRow: 5, gridColumn: 12, discovery: "1817", details: "Tóxico." },
+
+    { symbol: "In", name: "Índio",       atomicNumber: 49, mass: 114.82, period: 5, group: 13, type: "Metal", state: "Sólido", gridRow: 5, gridColumn: 13, discovery: "1863", details: "Painéis LCD." },
+    { symbol: "Sn", name: "Estanho",     atomicNumber: 50, mass: 118.71, period: 5, group: 14, type: "Metal", state: "Sólido", gridRow: 5, gridColumn: 14, discovery: "Antiguidade", details: "Soldas." },
+    { symbol: "Sb", name: "Antimônio",   atomicNumber: 51, mass: 121.76, period: 5, group: 15, type: "Semimetal", state: "Sólido", gridRow: 5, gridColumn: 15, discovery: "Antiguidade", details: "Resistência ao fogo." },
+    { symbol: "Te", name: "Telúrio",     atomicNumber: 52, mass: 127.60, period: 5, group: 16, type: "Semimetal", state: "Sólido", gridRow: 5, gridColumn: 16, discovery: "1782", details: "Ligas especiais." },
+    { symbol: "I",  name: "Iodo",        atomicNumber: 53, mass: 126.90, period: 5, group: 17, type: "Halogênio", state: "Sólido", gridRow: 5, gridColumn: 17, discovery: "1811", details: "Hormônios da tireoide." },
+    { symbol: "Xe", name: "Xenônio",     atomicNumber: 54, mass: 131.29, period: 5, group: 18, type: "Gás Nobre", state: "Gás", gridRow: 5, gridColumn: 18, discovery: "1898", details: "Lâmpadas especiais." },
+
+    // ===== PERÍODO 6 =====
+    { symbol: "Cs", name: "Césio",       atomicNumber: 55, mass: 132.91, period: 6, group: 1,  type: "Metal Alcalino", state: "Sólido", gridRow: 6, gridColumn: 1, discovery: "1860", details: "Relógios atômicos." },
+    { symbol: "Ba", name: "Bário",       atomicNumber: 56, mass: 137.33, period: 6, group: 2,  type: "Metal Alcalino-terroso", state: "Sólido", gridRow: 6, gridColumn: 2, discovery: "1808", details: "Medicina radiológica." },
+
+    // Lantânidos
+    { symbol: "La", name: "Lantânio",    atomicNumber: 57, mass: 138.91, period: 6, group: 3, type: "Lantanídeo", state: "Sólido", gridRow: 8, gridColumn: 4, discovery: "1839", details: "Lâmpadas especiais." },
+    { symbol: "Ce", name: "Cério",       atomicNumber: 58, mass: 140.12, period: 6, group: null, type: "Lantanídeo", state: "Sólido", gridRow: 8, gridColumn: 5, discovery: "1803", details: "Catalisadores." },
+    { symbol: "Pr", name: "Praseodímio", atomicNumber: 59, mass: 140.91, period: 6, group: null, type: "Lantanídeo", state: "Sólido", gridRow: 8, gridColumn: 6, discovery: "1885", details: "Ímãs fortes." },
+    { symbol: "Nd", name: "Neodímio",    atomicNumber: 60, mass: 144.24, period: 6, group: null, type: "Lantanídeo", state: "Sólido", gridRow: 8, gridColumn: 7, discovery: "1885", details: "Ímãs de alto desempenho." },
+    { symbol: "Pm", name: "Promécio",    atomicNumber: 61, mass: 145,    period: 6, group: null, type: "Lantanídeo", state: "Sólido", gridRow: 8, gridColumn: 8, discovery: "1945", details: "Radioativo." },
+    { symbol: "Sm", name: "Samário",     atomicNumber: 62, mass: 150.36, period: 6, group: null, type: "Lantanídeo", state: "Sólido", gridRow: 8, gridColumn: 9, discovery: "1879", details: "Ímãs especiais." },
+    { symbol: "Eu", name: "Európio",     atomicNumber: 63, mass: 151.96, period: 6, group: null, type: "Lantanídeo", state: "Sólido", gridRow: 8, gridColumn: 10, discovery: "1901", details: "Telas de TV." },
+    { symbol: "Gd", name: "Gadolínio",   atomicNumber: 64, mass: 157.25, period: 6, group: null, type: "Lantanídeo", state: "Sólido", gridRow: 8, gridColumn: 11, discovery: "1880", details: "Ressonância magnética." },
+    { symbol: "Tb", name: "Térbio",      atomicNumber: 65, mass: 158.93, period: 6, group: null, type: "Lantanídeo", state: "Sólido", gridRow: 8, gridColumn: 12, discovery: "1843", details: "Lâmpadas verdes." },
+    { symbol: "Dy", name: "Disprósio",   atomicNumber: 66, mass: 162.50, period: 6, group: null, type: "Lantanídeo", state: "Sólido", gridRow: 8, gridColumn: 13, discovery: "1886", details: "Ímãs de alta temperatura." },
+    { symbol: "Ho", name: "Hólmio",      atomicNumber: 67, mass: 164.93, period: 6, group: null, type: "Lantanídeo", state: "Sólido", gridRow: 8, gridColumn: 14, discovery: "1878", details: "Corantes." },
+    { symbol: "Er", name: "Érbio",       atomicNumber: 68, mass: 167.26, period: 6, group: null, type: "Lantanídeo", state: "Sólido", gridRow: 8, gridColumn: 15, discovery: "1843", details: "Lasers." },
+    { symbol: "Tm", name: "Túlio",       atomicNumber: 69, mass: 168.93, period: 6, group: null, type: "Lantanídeo", state: "Sólido", gridRow: 8, gridColumn: 16, discovery: "1879", details: "Raro e caro." },
+    { symbol: "Yb", name: "Itérbio",     atomicNumber: 70, mass: 173.04, period: 6, group: null, type: "Lantanídeo", state: "Sólido", gridRow: 8, gridColumn: 17, discovery: "1878", details: "Fibra óptica." },
+    { symbol: "Lu", name: "Lutécio",     atomicNumber: 71, mass: 174.97, period: 6, group: null, type: "Lantanídeo", state: "Sólido", gridRow: 8, gridColumn: 18, discovery: "1907", details: "Catalisadores." },
+
+    { symbol: "Hf", name: "Háfnio",      atomicNumber: 72, mass: 178.49, period: 6, group: 4, type: "Metal de Transição", state: "Sólido", gridRow: 6, gridColumn: 4, discovery: "1923", details: "Reatores nucleares." },
+    { symbol: "Ta", name: "Tântalo",     atomicNumber: 73, mass: 180.95, period: 6, group: 5, type: "Metal de Transição", state: "Sólido", gridRow: 6, gridColumn: 5, discovery: "1802", details: "Eletrônicos." },
+    { symbol: "W",  name: "Tungstênio",  atomicNumber: 74, mass: 183.84, period: 6, group: 6, type: "Metal de Transição", state: "Sólido", gridRow: 6, gridColumn: 6, discovery: "1783", details: "Metal mais resistente." },
+    { symbol: "Re", name: "Rênio",       atomicNumber: 75, mass: 186.21, period: 6, group: 7, type: "Metal de Transição", state: "Sólido", gridRow: 6, gridColumn: 7, discovery: "1925", details: "Superligas." },
+    { symbol: "Os", name: "Ósmio",       atomicNumber: 76, mass: 190.23, period: 6, group: 8, type: "Metal de Transição", state: "Sólido", gridRow: 6, gridColumn: 8, discovery: "1803", details: "Metal mais denso." },
+    { symbol: "Ir", name: "Irídio",      atomicNumber: 77, mass: 192.22, period: 6, group: 9, type: "Metal de Transição", state: "Sólido", gridRow: 6, gridColumn: 9, discovery: "1803", details: "Super resistente." },
+    { symbol: "Pt", name: "Platina",     atomicNumber: 78, mass: 195.08, period: 6, group: 10, type: "Metal de Transição", state: "Sólido", gridRow: 6, gridColumn: 10, discovery: "1735", details: "Catalisadores e joias." },
+    { symbol: "Au", name: "Ouro",        atomicNumber: 79, mass: 196.97, period: 6, group: 11, type: "Metal de Transição", state: "Sólido", gridRow: 6, gridColumn: 11, discovery: "Antiguidade", details: "Metal precioso." },
+    { symbol: "Hg", name: "Mercúrio",    atomicNumber: 80, mass: 200.59, period: 6, group: 12, type: "Metal de Transição", state: "Líquido", gridRow: 6, gridColumn: 12, discovery: "Antiguidade", details: "Termômetros." },
+
+    { symbol: "Tl", name: "Tálio",       atomicNumber: 81, mass: 204.38, period: 6, group: 13, type: "Metal", state: "Sólido", gridRow: 6, gridColumn: 13, discovery: "1861", details: "Tóxico." },
+    { symbol: "Pb", name: "Chumbo",      atomicNumber: 82, mass: 207.2,  period: 6, group: 14, type: "Metal", state: "Sólido", gridRow: 6, gridColumn: 14, discovery: "Antiguidade", details: "Pesado e tóxico." },
+    { symbol: "Bi", name: "Bismuto",     atomicNumber: 83, mass: 208.98, period: 6, group: 15, type: "Metal", state: "Sólido", gridRow: 6, gridColumn: 15, discovery: "Antiguidade", details: "Baixa toxicidade." },
+    { symbol: "Po", name: "Polônio",     atomicNumber: 84, mass: 209,    period: 6, group: 16, type: "Metal", state: "Sólido", gridRow: 6, gridColumn: 16, discovery: "1898", details: "Extremamente radioativo." },
+    { symbol: "At", name: "Astato",      atomicNumber: 85, mass: 210,    period: 6, group: 17, type: "Halogênio", state: "Sólido", gridRow: 6, gridColumn: 17, discovery: "1940", details: "Raríssimo." },
+    { symbol: "Rn", name: "Radônio",     atomicNumber: 86, mass: 222,    period: 6, group: 18, type: "Gás Nobre", state: "Gás", gridRow: 6, gridColumn: 18, discovery: "1900", details: "Radioativo natural." },
+
+    // ===== PERÍODO 7 =====
+    { symbol: "Fr", name: "Frâncio",     atomicNumber: 87, mass: 223,    period: 7, group: 1,  type: "Metal Alcalino", state: "Sólido", gridRow: 7, gridColumn: 1, discovery: "1939", details: "Extremamente raro." },
+    { symbol: "Ra", name: "Rádio",       atomicNumber: 88, mass: 226,    period: 7, group: 2,  type: "Metal Alcalino-terroso", state: "Sólido", gridRow: 7, gridColumn: 2, discovery: "1898", details: "Altamente radioativo." },
+
+    // Actinídeos
+    { symbol: "Ac", name: "Actínio",     atomicNumber: 89, mass: 227,    period: 7, group: null, type: "Actinídeo", state: "Sólido", gridRow: 9, gridColumn: 4, discovery: "1899", details: "Muito radioativo." },
+    { symbol: "Th", name: "Tório",       atomicNumber: 90, mass: 232.04, period: 7, group: null, type: "Actinídeo", state: "Sólido", gridRow: 9, gridColumn: 5, discovery: "1829", details: "Possível combustível nuclear." },
+    { symbol: "Pa", name: "Protactínio", atomicNumber: 91, mass: 231.04, period: 7, group: null, type: "Actinídeo", state: "Sólido", gridRow: 9, gridColumn: 6, discovery: "1913", details: "Raro." },
+    { symbol: "U",  name: "Urânio",      atomicNumber: 92, mass: 238.03, period: 7, group: null, type: "Actinídeo", state: "Sólido", gridRow: 9, gridColumn: 7, discovery: "1789", details: "Nuclear." },
+    { symbol: "Np", name: "Neptúnio",    atomicNumber: 93, mass: 237,    period: 7, group: null, type: "Actinídeo", state: "Sólido", gridRow: 9, gridColumn: 8, discovery: "1940", details: "Sintético." },
+    { symbol: "Pu", name: "Plutônio",    atomicNumber: 94, mass: 244,    period: 7, group: null, type: "Actinídeo", state: "Sólido", gridRow: 9, gridColumn: 9, discovery: "1940", details: "Armas nucleares." },
+    { symbol: "Am", name: "Amerício",    atomicNumber: 95, mass: 243,    period: 7, group: null, type: "Actinídeo", state: "Sólido", gridRow: 9, gridColumn: 10, discovery: "1944", details: "Detectores de fumaça." },
+    { symbol: "Cm", name: "Cúrio",       atomicNumber: 96, mass: 247,    period: 7, group: null, type: "Actinídeo", state: "Sólido", gridRow: 9, gridColumn: 11, discovery: "1944", details: "Muito radioativo." },
+    { symbol: "Bk", name: "Berquélio",   atomicNumber: 97, mass: 247,    period: 7, group: null, type: "Actinídeo", state: "Sólido", gridRow: 9, gridColumn: 12, discovery: "1949", details: "Extremamente raro." },
+    { symbol: "Cf", name: "Califórnio",   atomicNumber: 98, mass: 251,    period: 7, group: null, type: "Actinídeo", state: "Sólido", gridRow: 9, gridColumn: 13, discovery: "1950", details: "Fonte de nêutrons." },
+    { symbol: "Es", name: "Einstênio",   atomicNumber: 99, mass: 252,    period: 7, group: null, type: "Actinídeo", state: "Sólido", gridRow: 9, gridColumn: 14, discovery: "1952", details: "Produzido em explosões nucleares." },
+    { symbol: "Fm", name: "Férmio",      atomicNumber: 100, mass: 257,  period: 7, group: null, type: "Actinídeo", state: "Sólido", gridRow: 9, gridColumn: 15, discovery: "1952", details: "Sintético e raro." },
+    { symbol: "Md", name: "Mendelévio",  atomicNumber: 101, mass: 258,  period: 7, group: null, type: "Actinídeo", state: "Sólido", gridRow: 9, gridColumn: 16, discovery: "1955", details: "Nomeado por Mendeleev." },
+    { symbol: "No", name: "Nobélio",     atomicNumber: 102, mass: 259,  period: 7, group: null, type: "Actinídeo", state: "Sólido", gridRow: 9, gridColumn: 17, discovery: "1957", details: "Extremamente instável." },
+    { symbol: "Lr", name: "Laurêncio",   atomicNumber: 103, mass: 266,  period: 7, group: null, type: "Actinídeo", state: "Sólido", gridRow: 9, gridColumn: 18, discovery: "1961", details: "Sintético." },
+
+    { symbol: "Rf", name: "Rutherfórdio", atomicNumber: 104, mass: 267, period: 7, group: 4, type: "Metal de Transição", state: "Sólido", gridRow: 7, gridColumn: 4, discovery: "1969", details: "Elemento sintético." },
+    { symbol: "Db", name: "Dúbnio",       atomicNumber: 105, mass: 268, period: 7, group: 5, type: "Metal de Transição", state: "Sólido", gridRow: 7, gridColumn: 5, discovery: "1967", details: "Instável." },
+    { symbol: "Sg", name: "Seabórgio",    atomicNumber: 106, mass: 269, period: 7, group: 6, type: "Metal de Transição", state: "Sólido", gridRow: 7, gridColumn: 6, discovery: "1974", details: "Sintético." },
+    { symbol: "Bh", name: "Bóhrio",       atomicNumber: 107, mass: 270, period: 7, group: 7, type: "Metal de Transição", state: "Sólido", gridRow: 7, gridColumn: 7, discovery: "1976", details: "Extremamente instável." },
+    { symbol: "Hs", name: "Hássio",       atomicNumber: 108, mass: 277, period: 7, group: 8, type: "Metal de Transição", state: "Sólido", gridRow: 7, gridColumn: 8, discovery: "1984", details: "Muito radioativo." },
+    { symbol: "Mt", name: "Meitnério",    atomicNumber: 109, mass: 278, period: 7, group: 9, type: "Metal de Transição", state: "Sólido", gridRow: 7, gridColumn: 9, discovery: "1982", details: "Nomeado por Lise Meitner." },
+    { symbol: "Ds", name: "Darmstádtio",  atomicNumber: 110, mass: 281, period: 7, group: 10, type: "Metal de Transição", state: "Sólido", gridRow: 7, gridColumn: 10, discovery: "1994", details: "Elemento sintético." },
+    { symbol: "Rg", name: "Roentgênio",  atomicNumber: 111, mass: 282, period: 7, group: 11, type: "Metal de Transição", state: "Sólido", gridRow: 7, gridColumn: 11, discovery: "1994", details: "Nomeado por Röntgen." },
+    { symbol: "Cn", name: "Copernício",  atomicNumber: 112, mass: 285, period: 7, group: 12, type: "Metal de Transição", state: "Gasoso?", gridRow: 7, gridColumn: 12, discovery: "1996", details: "Instável." },
+
+    { symbol: "Nh", name: "Nihônio",      atomicNumber: 113, mass: 286, period: 7, group: 13, type: "Metal", state: "Desconhecido", gridRow: 7, gridColumn: 13, discovery: "2003", details: "Elemento superpesado." },
+    { symbol: "Fl", name: "Fleróvio",     atomicNumber: 114, mass: 289, period: 7, group: 14, type: "Metal", state: "Desconhecido", gridRow: 7, gridColumn: 14, discovery: "1998", details: "Muito instável." },
+    { symbol: "Mc", name: "Moscóvio",     atomicNumber: 115, mass: 290, period: 7, group: 15, type: "Metal", state: "Desconhecido", gridRow: 7, gridColumn: 15, discovery: "2003", details: "Elemento sintético." },
+    { symbol: "Lv", name: "Livermório",   atomicNumber: 116, mass: 293, period: 7, group: 16, type: "Metal", state: "Desconhecido", gridRow: 7, gridColumn: 16, discovery: "2000", details: "Extremamente instável." },
+    { symbol: "Ts", name: "Tenessino",    atomicNumber: 117, mass: 294, period: 7, group: 17, type: "Halogênio", state: "Desconhecido", gridRow: 7, gridColumn: 17, discovery: "2010", details: "Elementos superpesados." },
+    { symbol: "Og", name: "Oganessônio",  atomicNumber: 118, mass: 294, period: 7, group: 18, type: "Gás Nobre (superpesado)", state: "Desconhecido", gridRow: 7, gridColumn: 18, discovery: "2002", details: "Elemento extremamente instável." }
+];

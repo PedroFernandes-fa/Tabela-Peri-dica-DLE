@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tabela Periódica DLE</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <h1 onclick="showSection('section-menu')" style="cursor:pointer">Tabela Periódica DLE</h1>
+            <h2 id="current-section-title"></h2>
+        </header>
+
+        <main>
+            <section id="section-menu" class="content-section active">
+                <nav id="main-menu">
+                    <ul>
+                        <li><button onclick="showSection('section-chute-tabela', 'Chute a Tabela')">Chute a Tabela</button></li>
+                        <li><button onclick="showSection('section-chute-elemento', 'Chute o Elemento')">Chute o Elemento</button></li>
+                        <li><button onclick="showSection('section-qual-elemento', 'Qual o Elemento')">Qual o Elemento</button></li>
+                        <li><button onclick="showSection('section-tabela-interativa', 'Tabela Interativa')">Tabela Interativa</button></li>
+                    </ul>
+                </nav>
+            </section>
+
+            <section id="section-chute-tabela" class="content-section hidden">
+                <input type="text" id="guess-input-tabela" placeholder="Digite o nome ou símbolo">
+                <button onclick="checkGuessTabela()"> Adicionar </button>
+                <div id="periodic-table-grid"></div>
+            </section>
+
+            <section id="section-chute-elemento" class="content-section hidden">
+                <input type="text" id="guess-input-elemento" placeholder="Tente adivinhar o elemento">
+                <button onclick="submitGuessElemento()"> Chutar </button>
+                <div id="feedback-log">
+                    <div class="guess-header">
+                        <span>Elemento</span>
+                        <span>Nº Atômico</span>
+                        <span>Estado</span>
+                        <span>Ano</span>
+                    </div>
+                    <div id="guess-container"></div> </div>
+            </section>
+
+            <section id="section-qual-elemento" class="content-section hidden">
+                <p id="element-clue"> Aguardando pista... </p>
+                <input type="text" id="guess-input-qual" placeholder="Qual elemento é este?">
+                <button onclick="submitGuessQual()"> Responder </button>
+            </section>
+
+            <section id="section-tabela-interativa" class="content-section hidden">
+                <div id="full-periodic-table"></div>
+                <div id="element-details">
+                    <h3> Detalhes do Elemento </h3>
+                    <p> Clique em um elemento para ver as informações. </p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Desenvolvido por <strong>Pedro Fernandes</strong></p>
+        </footer>
+
+        <script type="module" src="main.js"></script>
+    </body>
+</html>
